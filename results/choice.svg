@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="400" fill="#fff"/>
+<text x="40" y="34" font-size="18" font-weight="bold" fill="#0b0b0b">DMart Ready needs a small profit to match new stores. Today it loses 7.5%</text>
+<text x="40" y="56" font-size="12.5" fill="#52514e">Value created per INR 100 invested, over ten years plus an end value. Base-case estimate.</text>
+<line x1="100" x2="680" y1="318.7" y2="318.7" stroke="#e1e0d9"/><text x="90" y="322.7" font-size="12" text-anchor="end" fill="#52514e">-200</text>
+<line x1="100" x2="680" y1="282.4" y2="282.4" stroke="#e1e0d9"/><text x="90" y="286.4" font-size="12" text-anchor="end" fill="#52514e">-100</text>
+<line x1="100" x2="680" y1="246.1" y2="246.1" stroke="#a9a79f"/><text x="90" y="250.1" font-size="12" text-anchor="end" fill="#52514e">0</text>
+<line x1="100" x2="680" y1="209.7" y2="209.7" stroke="#e1e0d9"/><text x="90" y="213.7" font-size="12" text-anchor="end" fill="#52514e">+100</text>
+<line x1="100" x2="680" y1="173.4" y2="173.4" stroke="#e1e0d9"/><text x="90" y="177.4" font-size="12" text-anchor="end" fill="#52514e">+200</text>
+<line x1="100" x2="680" y1="137.1" y2="137.1" stroke="#e1e0d9"/><text x="90" y="141.1" font-size="12" text-anchor="end" fill="#52514e">+300</text>
+<line x1="100" x2="680" y1="100.8" y2="100.8" stroke="#e1e0d9"/><text x="90" y="104.8" font-size="12" text-anchor="end" fill="#52514e">+400</text>
+<text x="100.0" y="362" font-size="12" text-anchor="middle" fill="#52514e">-2%</text>
+<text x="196.7" y="362" font-size="12" text-anchor="middle" fill="#52514e">-1%</text>
+<text x="293.4" y="362" font-size="12" text-anchor="middle" fill="#52514e">0%</text>
+<text x="390.1" y="362" font-size="12" text-anchor="middle" fill="#52514e">1%</text>
+<text x="486.8" y="362" font-size="12" text-anchor="middle" fill="#52514e">2%</text>
+<text x="583.5" y="362" font-size="12" text-anchor="middle" fill="#52514e">3%</text>
+<text x="680.2" y="362" font-size="12" text-anchor="middle" fill="#52514e">4%</text>
+<line x1="100" x2="680" y1="234.2" y2="234.2" stroke="#0b0b0b" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="104" y="226.2" font-size="13" fill="#0b0b0b">New stores: +33</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" points="100.0,340.0 148.3,325.5 196.7,311.0 245.1,296.5 293.4,282.0 341.8,257.9 390.1,233.7 438.4,209.6 486.8,185.5 535.2,161.4 583.5,137.6 631.9,113.8 680.2,90.0"/>
+<text x="573.8" y="131.6" font-size="13" text-anchor="end" fill="#0b0b0b">DMart Ready</text>
+<circle cx="389.2" cy="234.2" r="5" fill="#2a78d6" stroke="#fff" stroke-width="2"/>
+<text x="399.2" y="254.2" font-size="13" fill="#0b0b0b">Equal at a 1.0% margin</text>
+<text x="390" y="386" font-size="12.5" text-anchor="middle" fill="#52514e">Online profit margin reached by year four (today: -7.5%)</text>
+</svg>

@@ -1,0 +1,11 @@
+key,value,unit,what,source,url
+online_sales_fy25,3502,INR crore,DMart Ready (Avenue E-Commerce) revenue FY25,Outlook Business,https://www.outlookbusiness.com/corporate/dmart-parent-approves-up-to-500-cr-investment-for-e-grocery-arm-despite-rising-losses
+online_sales_fy26,4093.61,INR crore,DMart Ready revenue FY26,DMart annual report FY26,https://www.bseindia.com/xml-data/corpfiling/Attachhis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf
+online_loss_fy25,247.37,INR crore,DMart Ready loss FY25,DMart annual report FY26,https://www.bseindia.com/xml-data/corpfiling/Attachhis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf
+online_loss_fy26,306.53,INR crore,DMart Ready loss FY26,DMart annual report FY26,https://www.bseindia.com/xml-data/corpfiling/Attachhis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf
+new_money,500,INR crore,Further investment in DMart Ready approved in August 2026 (upper limit),Outlook Business,https://www.outlookbusiness.com/corporate/dmart-parent-approves-up-to-500-cr-investment-for-e-grocery-arm-despite-rising-losses
+capex_fy26,4031.62,INR crore,Cash spent on property and equipment FY26 (standalone; includes land and distribution centres),DMart annual report FY26,https://www.bseindia.com/xml-data/corpfiling/Attachhis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf
+land_share,0.455,share,Freehold land in FY26 additions (1795.06 of 3941.69),DMart annual report FY26,https://www.bseindia.com/xml-data/corpfiling/Attachhis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf
+inventory_days,33.2,days,Days of inventory FY26,Scanx on DMart investor presentation,https://scanx.trade/stock-market-news/companies/avenue-supermarts-fy26-results-revenue-rises-15-9-to-66-968-cr/46523060
+payable_days,7.2,days,Days of payables FY26,Scanx on DMart investor presentation,https://scanx.trade/stock-market-news/companies/avenue-supermarts-fy26-results-revenue-rises-15-9-to-66-968-cr/46523060
+goods_cost_share,0.857,share,Cost of goods sold over revenue FY26 (57391 of 66968),DMart annual report FY26,https://www.bseindia.com/xml-data/corpfiling/Attachhis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf

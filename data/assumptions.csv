@@ -1,0 +1,6 @@
+key,low,base,high,unit,why
+new_store_productivity,0.70,0.85,1.00,share of average sales per sq ft,"What a new store sells once settled, compared with the chain today. New sites are often weaker than old ones."
+cannibalisation,0.00,0.10,0.20,share,"Sales a new store takes from existing DMart stores."
+sales_growth,0.02,0.04,0.06,per year,"Growth in sales per sq ft, in rupees. FY22-FY26 average was higher, but FY26 fell."
+discount_rate,0.10,0.12,0.14,per year,"Return an investor could expect elsewhere at similar risk."
+online_growth,0.10,0.17,0.25,per year,"Growth in online sales. FY26 was 17%."
